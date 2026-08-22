@@ -7,7 +7,7 @@
     "mistralai": "mistralai/mistral-small-2603",
     "x-ai": "x-ai/grok-4.5",
     "qwen": "qwen/qwen3.8-27b",
-    "xiaomi": "xiaomi/mimo-2.5",
+    "xiaomi": "xiaomi/mimo-v2.5",
     "moonshotai": "moonshotai/kimi-k2.6"    
   },
   "reasoning_models": {
@@ -18,7 +18,7 @@
     "mistralai": "mistralai/mistral-medium-3-5",
     "x-ai": "x-ai/grok-4.6",
     "qwen": "qwen/qwen3.8-max",
-    "xiaomi": "xiaomi/mimo-2.5",
+    "xiaomi": "xiaomi/mimo-v2.5",
     "moonshotai": "moonshotai/kimi-k3"    
   },
   "task_models": {
